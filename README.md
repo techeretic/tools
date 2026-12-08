@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> ### This repository is archived
+> On 2026-12-08 the tools moved into the TinyBench.Tools project and are no longer published to npm. This repo and the `@pshetye/tools` package stay frozen at **v0.5.0**.
+> Use the tools at **[tinybench.tools](https://tinybench.tools)**.
+
 <p align="center">
   <img src="docs/banner.svg" alt="@pshetye/tools: 74 private tools that run in your browser" width="100%">
 </p>
